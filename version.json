@@ -1,0 +1,16 @@
+{
+ "version": "0.3.0",
+ "news": [
+  "Les mises à jour se font maintenant dans l'application, d'un clic."
+ ],
+ "windows": {
+  "url": "https://raw.githubusercontent.com/simonsalefranque-coder/MusiquePapa-telechargement/2658d7b42a3aafc01d00b4ffc0270845796a4dbf/MusiquePapa.exe",
+  "size": 26512896,
+  "sha256": "3e6c361355f2eb6f66a6d759689f421f9379daef0d8ff5431b95209c73e6c876"
+ },
+ "mac": {
+  "url": "https://raw.githubusercontent.com/simonsalefranque-coder/MusiquePapa-telechargement/2658d7b42a3aafc01d00b4ffc0270845796a4dbf/MusiquePapa-Mac.zip",
+  "size": 21556615,
+  "sha256": "65d88a9783d6831d214ccfcc727bcb48ddac0c017d5c37e7040359e20d0a89f2"
+ }
+}
