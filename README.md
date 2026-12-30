@@ -2,7 +2,9 @@
 
 Pour voir, écouter et modifier ses partitions sur l'ordinateur, et pour ranger ses chansons.
 
-Version 0.2.0, du 30 décembre 2026. Pour passer à une nouvelle version, télécharge-la et remplace l'ancienne application : les chansons et les réglages sont gardés.
+Version 0.3.0, du 30 décembre 2026. À partir de cette version, l'application propose elle-même les suivantes et les installe d'un clic.
+
+Pour passer de la 0.2.0 à la 0.3.0, il faut encore la télécharger ici et remplacer l'ancienne application : les chansons et les réglages sont gardés.
 
 ## [⬇️ Télécharger pour Windows](https://github.com/simonsalefranque-coder/MusiquePapa-telechargement/raw/main/MusiquePapa.exe)
 
@@ -20,6 +22,6 @@ Version 0.2.0, du 30 décembre 2026. Pour passer à une nouvelle version, télé
 xattr -dr com.apple.quarantine /Applications/MusiquePapa.app
 ```
 
-4. Ouvre MusiquePapa normalement. La ligne du Terminal est à refaire seulement après un nouveau téléchargement.
+4. Ouvre MusiquePapa normalement. La ligne du Terminal n'est pas à refaire quand l'application se met à jour elle-même.
 
 Ces messages apparaissent parce que l'application n'est pas signée auprès de Microsoft ni d'Apple.
