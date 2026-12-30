@@ -1,6 +1,8 @@
 # MusiquePapa pour ordinateur
 
-Pour ranger et préparer ses chansons sur l'ordinateur.
+Pour voir, écouter et modifier ses partitions sur l'ordinateur, et pour ranger ses chansons.
+
+Version 0.2.0, du 30 décembre 2026. Pour passer à une nouvelle version, télécharge-la et remplace l'ancienne application : les chansons et les réglages sont gardés.
 
 ## [⬇️ Télécharger pour Windows](https://github.com/simonsalefranque-coder/MusiquePapa-telechargement/raw/main/MusiquePapa.exe)
 
