@@ -2,9 +2,11 @@
 
 Pour voir, écouter et modifier ses partitions sur l'ordinateur, et pour ranger ses chansons.
 
-Version 0.3.0, du 30 décembre 2026. À partir de cette version, l'application propose elle-même les suivantes et les installe d'un clic.
+Version 0.4.0, du 2 janvier 2027 : elle ouvre aussi les partitions MusicXML, MIDI et MuseScore, avec un clavier de piano sous la partition.
 
-Pour passer de la 0.2.0 à la 0.3.0, il faut encore la télécharger ici et remplacer l'ancienne application : les chansons et les réglages sont gardés.
+Depuis la 0.3.0, l'application propose elle-même les nouvelles versions et les installe d'un clic.
+
+Avec une version plus ancienne que la 0.3.0, il faut encore la télécharger ici et remplacer l'ancienne application : les chansons et les réglages sont gardés.
 
 ## [⬇️ Télécharger pour Windows](https://github.com/simonsalefranque-coder/MusiquePapa-telechargement/raw/main/MusiquePapa.exe)
 
