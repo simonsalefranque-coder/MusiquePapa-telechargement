@@ -1,16 +1,18 @@
 {
- "version": "0.3.0",
+ "version": "0.4.0",
  "news": [
-  "Les mises à jour se font maintenant dans l'application, d'un clic."
+  "Les partitions MusicXML, MIDI et MuseScore s'ouvrent sur l'ordinateur, sans rien exporter.",
+  "Un clavier de piano sous la partition montre les touches jouées.",
+  "On peut écouter les deux mains, ou une seule."
  ],
  "windows": {
-  "url": "https://raw.githubusercontent.com/simonsalefranque-coder/MusiquePapa-telechargement/2658d7b42a3aafc01d00b4ffc0270845796a4dbf/MusiquePapa.exe",
-  "size": 26512896,
-  "sha256": "3e6c361355f2eb6f66a6d759689f421f9379daef0d8ff5431b95209c73e6c876"
+  "url": "https://raw.githubusercontent.com/simonsalefranque-coder/MusiquePapa-telechargement/c1b0758ac61e12d6e7ab3b5aee4fba203f228b42/MusiquePapa.exe",
+  "size": 27333632,
+  "sha256": "8be5ff489f18bc7445f584cd1a655ed8c93a8ec6bc95a34b7150b5046a84a5f5"
  },
  "mac": {
-  "url": "https://raw.githubusercontent.com/simonsalefranque-coder/MusiquePapa-telechargement/2658d7b42a3aafc01d00b4ffc0270845796a4dbf/MusiquePapa-Mac.zip",
-  "size": 21556615,
-  "sha256": "65d88a9783d6831d214ccfcc727bcb48ddac0c017d5c37e7040359e20d0a89f2"
+  "url": "https://raw.githubusercontent.com/simonsalefranque-coder/MusiquePapa-telechargement/c1b0758ac61e12d6e7ab3b5aee4fba203f228b42/MusiquePapa-Mac.zip",
+  "size": 21675735,
+  "sha256": "e41cff9abe53c70dd235a41c085a8702f347f1a4e48de060e1b085ebc4fa9723"
  }
 }
